@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="WeatherData" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/WeatherData" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/WeatherData" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="Bst.h" />
+		<Unit filename="Controllers.cpp" />
+		<Unit filename="Controllers.h" />
+		<Unit filename="DataLoadingCsv.cpp" />
+		<Unit filename="DataLoadingCsv.h" />
+		<Unit filename="Date.cpp" />
+		<Unit filename="Date.h" />
+		<Unit filename="DateTime.cpp" />
+		<Unit filename="DateTime.h" />
+		<Unit filename="FormulasHelper.cpp" />
+		<Unit filename="FormulasHelper.h" />
+		<Unit filename="Map.h" />
+		<Unit filename="ModelHelper.cpp" />
+		<Unit filename="ModelHelper.h" />
+		<Unit filename="ModelHelperFormula.cpp" />
+		<Unit filename="ModelHelperFormula.h" />
+		<Unit filename="Time.cpp" />
+		<Unit filename="Time.h" />
+		<Unit filename="Vector.h" />
+		<Unit filename="Views.cpp" />
+		<Unit filename="Views.h" />
+		<Unit filename="WeatherRecord.cpp" />
+		<Unit filename="WeatherRecord.h" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>

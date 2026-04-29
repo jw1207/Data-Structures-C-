@@ -1,0 +1,426 @@
+# depslib dependency file v1.0
+1760447740 source:c:\users\justin\desktop\weatherdata\date.cpp
+	"Date.h"
+
+1760447830 c:\users\justin\desktop\weatherdata\date.h
+	<iostream>
+	<string>
+
+1760459115 source:c:\users\justin\desktop\weatherdata\main.cpp
+	<iostream>
+	<string>
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	"Views.h"
+
+1760458246 c:\users\justin\desktop\weatherdata\dataloadingcsv.h
+	"WeatherRecord.h"
+	"Vector.h"
+	<string>
+
+1760462532 c:\users\justin\desktop\weatherdata\weatherrecord.h
+	"Date.h"
+	"Time.h"
+
+1760447843 c:\users\justin\desktop\weatherdata\time.h
+	<iostream>
+
+1760370165 c:\users\justin\desktop\weatherdata\vector.h
+	<vector>
+	<iostream>
+
+1760452882 c:\users\justin\desktop\weatherdata\views.h
+	"Date.h"
+	"Time.h"
+	<string>
+
+1760447873 source:c:\users\justin\desktop\weatherdata\time.cpp
+	"Time.h"
+
+1760461520 source:c:\users\justin\desktop\weatherdata\weatherlog.cpp
+	"WeatherLog.h"
+
+1760460365 c:\users\justin\desktop\weatherdata\weatherlog.h
+	"Vector.h"
+	"WeatherRecord.h"
+
+1760455645 source:c:\users\justin\desktop\weatherdata\weatherrecord.cpp
+	"WeatherRecord.h"
+
+1760460725 source:c:\users\justin\desktop\weatherdata\modelhelper.cpp
+	"ModelHelper.h"
+
+1760460751 c:\users\justin\desktop\weatherdata\modelhelper.h
+	"WeatherLog.h"
+	"WeatherRecord.h"
+
+1760461264 source:c:\users\justin\desktop\weatherdata\formulashelper.cpp
+	<cmath>
+	"FormulasHelper.h"
+
+1760461041 c:\users\justin\desktop\weatherdata\formulashelper.h
+	"WeatherLog.h"
+	"DataType.h"
+
+1759640280 c:\users\justin\desktop\weatherdata\datatype.h
+
+1760461568 source:c:\users\justin\desktop\weatherdata\views.cpp
+	<string>
+	<iomanip>
+	"Views.h"
+
+1760462043 source:c:\users\justin\desktop\weatherdata\controllers.cpp
+	"Controllers.h"
+	"Views.h"
+	"ModelHelper.h"
+	"WeatherLog.h"
+	"WeatherRecord.h"
+	"FormulasHelper.h"
+	<fstream>
+
+1760459867 c:\users\justin\desktop\weatherdata\controllers.h
+	"WeatherLog.h"
+	"WeatherRecord.h"
+
+1760447740 source:c:\users\justin\desktop\weatherdata\program\date.cpp
+	"Date.h"
+
+1760447830 c:\users\justin\desktop\weatherdata\program\date.h
+	<iostream>
+	<string>
+
+1760461264 source:c:\users\justin\desktop\weatherdata\program\formulashelper.cpp
+	<cmath>
+	"FormulasHelper.h"
+
+1760538282 c:\users\justin\desktop\weatherdata\program\formulashelper.h
+	"WeatherLog.h"
+	"DataType.h"
+
+1760462703 c:\users\justin\desktop\weatherdata\program\weatherlog.h
+	"Vector.h"
+	"WeatherRecord.h"
+
+1760370165 c:\users\justin\desktop\weatherdata\program\vector.h
+	<vector>
+	<iostream>
+
+1760540755 c:\users\justin\desktop\weatherdata\program\weatherrecord.h
+	"Date.h"
+	"Time.h"
+
+1760447843 c:\users\justin\desktop\weatherdata\program\time.h
+	<iostream>
+
+1759640280 c:\users\justin\desktop\weatherdata\program\datatype.h
+
+1760548138 source:c:\users\justin\desktop\weatherdata\program\main.cpp
+	<iostream>
+	<string>
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	"Views.h"
+	"Controllers.h"
+
+1760510888 c:\users\justin\desktop\weatherdata\program\dataloadingcsv.h
+	"WeatherRecord.h"
+	"Vector.h"
+	<string>
+
+1760585880 c:\users\justin\desktop\weatherdata\program\views.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+	"WeatherRecord.h"
+	<string>
+
+1760584914 source:c:\users\justin\desktop\weatherdata\program\modelhelper.cpp
+	"ModelHelper.h"
+
+1760585081 c:\users\justin\desktop\weatherdata\program\modelhelper.h
+	"WeatherLog.h"
+	"WeatherRecord.h"
+
+1760447873 source:c:\users\justin\desktop\weatherdata\program\time.cpp
+	"Time.h"
+
+1760586175 source:c:\users\justin\desktop\weatherdata\program\views.cpp
+	<string>
+	<iomanip>
+	<fstream>
+	"Views.h"
+	"Controllers.h"
+
+1760461520 source:c:\users\justin\desktop\weatherdata\program\weatherlog.cpp
+	"WeatherLog.h"
+
+1760623825 source:c:\users\justin\desktop\weatherdata\program\controllers.cpp
+	"Controllers.h"
+	"Views.h"
+	"ModelHelper.h"
+	"WeatherLog.h"
+	"FormulasHelper.h"
+	"ModelHelperFormula.h"
+	<fstream>
+
+1760587745 c:\users\justin\desktop\weatherdata\program\controllers.h
+	"WeatherLog.h"
+
+1760546390 source:c:\users\justin\desktop\weatherdata\program\dataloadingcsv.cpp
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	<fstream>
+	<sstream>
+	<iostream>
+
+1760462703 source:c:\users\justin\desktop\weatherdata\program\weatherrecord.cpp
+	"WeatherRecord.h"
+
+1760583590 source:c:\users\justin\desktop\weatherdata\program\modelhelperformula.cpp
+	"ModelHelperFormula.h"
+	"ModelHelper.h"
+
+1760582994 c:\users\justin\desktop\weatherdata\program\modelhelperformula.h
+	"WeatherRecord.h"
+	"Vector.h"
+	"FormulasHelper.h"
+
+1762308526 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\controllers.cpp
+	"Controllers.h"
+	"Views.h"
+	"ModelHelper.h"
+	"WeatherLog.h"
+	"FormulasHelper.h"
+	"ModelHelperFormula.h"
+	<fstream>
+	<iomanip>
+
+1762309163 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\controllers.h
+	"WeatherLog.h"
+
+1762255772 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\weatherlog.h
+	"Vector.h"
+	"WeatherRecord.h"
+
+1762255772 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\vector.h
+	<vector>
+	<iostream>
+
+1762255772 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\weatherrecord.h
+	"Date.h"
+	"Time.h"
+
+1762309825 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\date.h
+	<iostream>
+	<string>
+
+1762310380 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\time.h
+	<iostream>
+
+1762310401 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\views.h
+	"Date.h"
+	"Time.h"
+	"Vector.h"
+	"WeatherRecord.h"
+	<string>
+
+1762309491 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\modelhelper.h
+	"WeatherLog.h"
+	"WeatherRecord.h"
+
+1762309417 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\formulashelper.h
+	"WeatherLog.h"
+	"DataType.h"
+
+1762255772 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\datatype.h
+
+1762309572 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\modelhelperformula.h
+	"WeatherRecord.h"
+	"Vector.h"
+	"FormulasHelper.h"
+
+1762255772 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\dataloadingcsv.cpp
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	<fstream>
+	<sstream>
+	<iostream>
+
+1762309257 c:\users\justin\desktop\assignment2_ict283\weatherdata\program\dataloadingcsv.h
+	"WeatherRecord.h"
+	"Vector.h"
+	<string>
+
+1762309673 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\date.cpp
+	"Date.h"
+
+1762307627 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\formulashelper.cpp
+	<cmath>
+	<iomanip>
+	"FormulasHelper.h"
+
+1762255772 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\main.cpp
+	<iostream>
+	<string>
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	"Views.h"
+	"Controllers.h"
+
+1762268928 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\modelhelper.cpp
+	"ModelHelper.h"
+
+1762265934 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\modelhelperformula.cpp
+	"ModelHelperFormula.h"
+	"ModelHelper.h"
+
+1762309882 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\time.cpp
+	"Time.h"
+
+1762276646 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\views.cpp
+	<string>
+	<iomanip>
+	<fstream>
+	"Views.h"
+	"Controllers.h"
+
+1762255772 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\weatherlog.cpp
+	"WeatherLog.h"
+
+1762255772 source:c:\users\justin\desktop\assignment2_ict283\weatherdata\program\weatherrecord.cpp
+	"WeatherRecord.h"
+
+1762960126 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\controllers.cpp
+	"Controllers.h"
+	"Views.h"
+	"ModelHelper.h"
+	"WeatherRecord.h"
+	"FormulasHelper.h"
+	"ModelHelperFormula.h"
+	"Map.h"
+	"Bst.h"
+	"DateTime.h"
+	<fstream>
+	<iomanip>
+
+1762960239 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\controllers.h
+	"WeatherRecord.h"
+	"Map.h"
+	"Bst.h"
+	"DateTime.h"
+
+1762255772 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\weatherlog.h
+	"Vector.h"
+	"WeatherRecord.h"
+
+1762932837 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\vector.h
+	<vector>
+	<iostream>
+
+1762694999 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\weatherrecord.h
+	"Date.h"
+	"Time.h"
+
+1762869474 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\date.h
+	<iostream>
+	<string>
+
+1762869155 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\time.h
+	<iostream>
+
+1762936618 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\views.h
+	"Date.h"
+	"DateTime.h"
+	"Time.h"
+	<string>
+
+1762960286 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\modelhelper.h
+	"Vector.h"
+	"WeatherRecord.h"
+	"Map.h"
+	"Bst.h"
+	"DateTime.h"
+
+1762869337 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\formulashelper.h
+	"WeatherLog.h"
+
+1762255772 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\datatype.h
+
+1762960239 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\modelhelperformula.h
+	"WeatherRecord.h"
+	"Vector.h"
+	"Bst.h"
+	"DateTime.h"
+	"Map.h"
+
+1762960126 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\dataloadingcsv.cpp
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	"Vector.h"
+	<fstream>
+	<sstream>
+	<iostream>
+
+1762960239 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\dataloadingcsv.h
+	"WeatherRecord.h"
+	"Map.h"
+	"Bst.h"
+	"DateTime.h"
+	<string>
+
+1762876770 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\date.cpp
+	"Date.h"
+
+1762877403 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\formulashelper.cpp
+	<cmath>
+	"FormulasHelper.h"
+
+1762960126 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\main.cpp
+	<string>
+	"DataLoadingCsv.h"
+	"WeatherRecord.h"
+	"Views.h"
+	"Controllers.h"
+	"Map.h"
+	"Bst.h"
+	"DateTime.h"
+
+1762960126 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\modelhelper.cpp
+	"ModelHelper.h"
+
+1762960126 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\modelhelperformula.cpp
+	"ModelHelperFormula.h"
+	"ModelHelper.h"
+
+1762930859 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\time.cpp
+	"Time.h"
+
+1762939827 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\views.cpp
+	<string>
+	<iomanip>
+	<fstream>
+	<limits>
+	"Views.h"
+	"Controllers.h"
+
+1762255772 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\weatherlog.cpp
+	"WeatherLog.h"
+
+1762931905 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\weatherrecord.cpp
+	"WeatherRecord.h"
+
+1762959774 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\maps.h
+	<map>
+
+1762949195 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\bst.h
+
+1762661913 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\datetime.h
+	"Date.h"
+	"Time.h"
+
+1762877238 source:c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\datetime.cpp
+	"DateTime.h"
+
+1762960333 c:\users\justin\desktop\assignment2_ict283 - copy\weatherdata\program\map.h
+	<map>
+
